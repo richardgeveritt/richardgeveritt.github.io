@@ -26,5 +26,6 @@ I am a Professor of [Statistics at the University of Warwick](https://warwick.ac
 
 This site is mainly used to detail my software projects:
 
+* [ilike](https://richardgeveritt.github.io/ilike/): implentation of algorithms for Bayesian computation, with a particular focus on intractable likelihoods.
 * [ggsmc](https://richardgeveritt.github.io/ggsmc/): for visualising output from importance sampling, sequential Monte Carlo and ensemble-based methods.
 * [RClonOr](https://github.com/richardgeveritt/RClonOr): an R interface to reversible multipleJump MCMC inference for the ClonalOrigin model for homologous recomination in bacteria (as used in [this paper](https://projecteuclid.org/journals/bayesian-analysis/advance-publication/Speeding-up-Inference-of-Homologous-Recombination-in-Bacteria/10.1214/23-BA1388.full)).
